@@ -10,13 +10,13 @@
 Package:     greeting
 Version:     0.1
 Repo:        https://github.com/bblodget/basicforth-greeting
-Commit:      aad6bf29fd32a03996e2111c05da3a52f903691c
+Commit:      3c474c401f2284bb9071b804151f5ebf6ce8be73
 Run:         -
 Description: say hello -- a worked example of a BasicForth package
 
 Package:     dark-star
 Version:     0.1
 Repo:        https://github.com/bblodget/basicforth-dark-star
-Commit:      6b1a76da1233eef4eae812fc20453e5efe1c2575
-Run:         1 game
+Commit:      1a35da843c1aebfb6f8b09f6452a2ab24e4c634d
+Run:         dark-star
 Description: A really fun game.
