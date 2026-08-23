@@ -1,0 +1,22 @@
+# Packages this source offers. Read as data, never executed -- deciding
+# whether to install a package must not run its code.
+# Key: value, one per line; # begins a comment; a blank line ends an entry.
+#
+# Commit is a FULL 40-character SHA, never a tag or an abbreviation. A tag is a
+# pointer the package author can move, so pinning one pins nothing; a short SHA
+# is a prefix, not an identity. The full SHA is what makes the tree you get the
+# tree that was read.
+
+Package:     greeting
+Version:     0.1
+Repo:        https://github.com/bblodget/basicforth-greeting
+Commit:      aad6bf29fd32a03996e2111c05da3a52f903691c
+Run:         -
+Description: say hello -- a worked example of a BasicForth package
+
+Package:     dark-star
+Version:     0.1
+Repo:        https://github.com/bblodget/basicforth-dark-star
+Commit:      6b1a76da1233eef4eae812fc20453e5efe1c2575
+Run:         1 game
+Description: A really fun game.
