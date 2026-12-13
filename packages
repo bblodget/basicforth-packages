@@ -9,9 +9,9 @@
 # tree that was read.
 
 Package:     greeting
-Version:     0.1
+Version:     0.2
 Repo:        https://github.com/bblodget/basicforth-greeting
-Commit:      c4a05786c85d1536a45d7a3c769507990a5500de
+Commit:      e78dc5b4148215902a3958f1ba8d48165aef1a09
 Run:         -
 Description: say hello -- a worked example of a BasicForth package
 
