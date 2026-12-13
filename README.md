@@ -20,7 +20,7 @@ newer commit is a deliberate act, never something that happens to you.
 
 ## Using it
 
-From a BasicForth prompt, in a BasicForth newer than v0.19.0:
+From a BasicForth prompt, in BasicForth v0.20.0 or newer:
 
     require pkg.fs
     add-source brandon https://github.com/bblodget/basicforth-packages
@@ -30,7 +30,7 @@ From a BasicForth prompt, in a BasicForth newer than v0.19.0:
 `add-source` asks before it trusts this list. `pkg-install` clones the package
 at the commit pinned here, checks the clone is at that commit, and shows what
 it will link before it links anything. `help add-source` in BasicForth has the
-details.
+details, and `remove-source brandon` takes this list off again.
 
 ## Status
 
