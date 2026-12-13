@@ -18,8 +18,26 @@ tree that was read. A tag would not do — the package author can move it.
 your permissions, and this list can change after you have added it. Moving to a
 newer commit is a deliberate act, never something that happens to you.
 
+## Using it
+
+From a BasicForth prompt, in a BasicForth newer than v0.19.0:
+
+    require pkg.fs
+    add-source brandon https://github.com/bblodget/basicforth-packages
+    packages
+    pkg-install greeting
+
+`add-source` asks before it trusts this list. `pkg-install` clones the package
+at the commit pinned here, checks the clone is at that commit, and shows what
+it will link before it links anything. `help add-source` in BasicForth has the
+details.
+
 ## Status
 
 Early. Two packages, both written as worked examples rather than because anyone
-needed them. The tool that reads this file does not exist yet — see
-`docs/Package_Install.md` in the BasicForth repo for the design.
+needed them.
+
+## Licence
+
+GNU General Public License, version 2 only ([LICENSE](LICENSE)), the same as
+BasicForth. Each package carries its own licence in its own repository.

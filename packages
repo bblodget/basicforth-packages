@@ -1,6 +1,7 @@
 # Packages this source offers. Read as data, never executed -- deciding
 # whether to install a package must not run its code.
-# Key: value, one per line; # begins a comment; a blank line ends an entry.
+# Key: value, one per line; # begins a comment; a Package: line begins an
+# entry.
 #
 # Commit is a FULL 40-character SHA, never a tag or an abbreviation. A tag is a
 # pointer the package author can move, so pinning one pins nothing; a short SHA
@@ -10,13 +11,13 @@
 Package:     greeting
 Version:     0.1
 Repo:        https://github.com/bblodget/basicforth-greeting
-Commit:      76355e2ea5aa507cc0372115784364f99d3603e1
+Commit:      c4a05786c85d1536a45d7a3c769507990a5500de
 Run:         -
 Description: say hello -- a worked example of a BasicForth package
 
 Package:     dark-star
 Version:     0.1
 Repo:        https://github.com/bblodget/basicforth-dark-star
-Commit:      d695bdd4d61d6390361ad2754a912fdc96324540
+Commit:      af941498efb9f3509fc60a55c573e6e9c3daaf33
 Run:         dark-star
-Description: A really fun game.
+Description: A sliding-robot puzzle game: 25 decks of power cells, against a clock.
