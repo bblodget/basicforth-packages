@@ -20,32 +20,32 @@ newer commit is a deliberate act, never something that happens to you.
 
 ## Using it
 
-From a BasicForth prompt, in BasicForth v0.20.0 or newer:
+From a shell, with BasicForth v0.22.0 or newer installed:
+
+    chip add-source brandon https://github.com/bblodget/basicforth-packages
+    chip packages
+    chip install greeting
+
+`chip add-source` asks before it trusts this list. `chip install` clones the
+package at the commit pinned here, checks the clone is at that commit, and
+shows what it will link before it links anything. `chip remove-source brandon`
+takes this list off again, and `chip help` lists every command.
+
+When a pin here moves, nothing installed moves with it. `chip refresh` fetches
+this list again, `chip upgrade greeting` moves the installed package to the
+commit now pinned, and `chip rollback greeting` goes back to the one before.
+
+The same words work from a BasicForth prompt:
 
     require pkg.fs
     add-source brandon https://github.com/bblodget/basicforth-packages
     packages
     pkg-install greeting
+    refresh
+    upgrade greeting
 
-`add-source` asks before it trusts this list. `pkg-install` clones the package
-at the commit pinned here, checks the clone is at that commit, and shows what
-it will link before it links anything. `help add-source` in BasicForth has the
-details, and `remove-source brandon` takes this list off again.
-
-When a pin here moves, nothing installed moves with it. `refresh` fetches this
-list again, `upgrade greeting` moves the installed package to the commit now
-pinned, and `rollback greeting` goes back to the one before. Those need
-BasicForth v0.21.0 or newer.
-
-From a shell, `chip` does the same without a BasicForth prompt, in v0.22.0 or
-newer:
-
-    chip add-source brandon https://github.com/bblodget/basicforth-packages
-    chip install greeting
-    chip refresh
-    chip upgrade greeting
-
-`chip help` lists the rest.
+There, `help add-source` has the details. Sources arrived in v0.20.0, and
+`refresh`, `upgrade` and `rollback` in v0.21.0.
 
 ## Status
 
