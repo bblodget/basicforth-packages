@@ -32,6 +32,21 @@ at the commit pinned here, checks the clone is at that commit, and shows what
 it will link before it links anything. `help add-source` in BasicForth has the
 details, and `remove-source brandon` takes this list off again.
 
+When a pin here moves, nothing installed moves with it. `refresh` fetches this
+list again, `upgrade greeting` moves the installed package to the commit now
+pinned, and `rollback greeting` goes back to the one before. Those need
+BasicForth v0.21.0 or newer.
+
+From a shell, `chip` does the same without a BasicForth prompt, in v0.22.0 or
+newer:
+
+    chip add-source brandon https://github.com/bblodget/basicforth-packages
+    chip install greeting
+    chip refresh
+    chip upgrade greeting
+
+`chip help` lists the rest.
+
 ## Status
 
 Early. Two packages, both written as worked examples rather than because anyone
